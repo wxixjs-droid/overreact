@@ -1,0 +1,5 @@
+pillow==13.0.0
+numpy==2.5.5
+skia-python==144.1
+shapely==2.2.0
+mapbox-earcut==2.1.0

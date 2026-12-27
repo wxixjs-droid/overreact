@@ -1,0 +1,156 @@
+{
+  "tsundere": {
+    "anger": [
+      "voice/00",
+      "voice/01",
+      "voice/02"
+    ],
+    "awkwardness": [
+      "voice/03",
+      "voice/04"
+    ],
+    "surprise": [
+      "voice/05",
+      "voice/06"
+    ],
+    "gloom": [
+      "voice/07",
+      "voice/08",
+      "voice/09"
+    ],
+    "confusion": [
+      "voice/10",
+      "voice/11",
+      "voice/12"
+    ],
+    "baka": [
+      "voice/13"
+    ],
+    "affection": [
+      "voice/14",
+      "voice/15"
+    ],
+    "joy": [
+      "voice/16",
+      "voice/17"
+    ],
+    "panic": [
+      "voice/18",
+      "voice/19"
+    ]
+  },
+  "shy": {
+    "anger": [
+      "voice/20",
+      "voice/21"
+    ],
+    "awkwardness": [
+      "voice/22",
+      "voice/23"
+    ],
+    "surprise": [
+      "voice/24",
+      "voice/25"
+    ],
+    "gloom": [
+      "voice/26",
+      "voice/27",
+      "voice/28"
+    ],
+    "confusion": [
+      "voice/29",
+      "voice/11"
+    ],
+    "baka": [
+      "voice/30"
+    ],
+    "affection": [
+      "voice/31",
+      "voice/32"
+    ],
+    "joy": [
+      "voice/33",
+      "voice/34"
+    ],
+    "panic": [
+      "voice/35",
+      "voice/36"
+    ]
+  },
+  "genki": {
+    "anger": [
+      "voice/37",
+      "voice/38"
+    ],
+    "awkwardness": [
+      "voice/39",
+      "voice/40"
+    ],
+    "surprise": [
+      "voice/41",
+      "voice/42"
+    ],
+    "gloom": [
+      "voice/43",
+      "voice/44",
+      "voice/45"
+    ],
+    "confusion": [
+      "voice/46",
+      "voice/47"
+    ],
+    "baka": [
+      "voice/13"
+    ],
+    "affection": [
+      "voice/48",
+      "voice/15"
+    ],
+    "joy": [
+      "voice/49",
+      "voice/16"
+    ],
+    "panic": [
+      "voice/50",
+      "voice/51"
+    ]
+  },
+  "cool": {
+    "anger": [
+      "voice/52",
+      "voice/53"
+    ],
+    "awkwardness": [
+      "voice/54",
+      "voice/03"
+    ],
+    "surprise": [
+      "voice/55",
+      "voice/56"
+    ],
+    "gloom": [
+      "voice/57",
+      "voice/58",
+      "voice/07"
+    ],
+    "confusion": [
+      "voice/59",
+      "voice/60"
+    ],
+    "baka": [
+      "voice/30"
+    ],
+    "affection": [
+      "voice/61",
+      "voice/14"
+    ],
+    "joy": [
+      "voice/62",
+      "voice/34"
+    ],
+    "panic": [
+      "voice/63",
+      "voice/19"
+    ]
+  }
+}

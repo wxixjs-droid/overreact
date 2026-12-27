@@ -1,0 +1,586 @@
+{
+  "anger": {
+    "sounds": [
+      {
+        "name": "overreact:anger",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "awkwardness": {
+    "sounds": [
+      {
+        "name": "overreact:awkwardness",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "surprise": {
+    "sounds": [
+      {
+        "name": "overreact:surprise",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "gloom": {
+    "sounds": [
+      {
+        "name": "overreact:gloom",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "confusion": {
+    "sounds": [
+      {
+        "name": "overreact:confusion",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "baka": {
+    "sounds": [
+      {
+        "name": "overreact:baka",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "affection": {
+    "sounds": [
+      {
+        "name": "overreact:affection",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "joy": {
+    "sounds": [
+      {
+        "name": "overreact:joy",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "panic": {
+    "sounds": [
+      {
+        "name": "overreact:panic",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/00": {
+    "sounds": [
+      {
+        "name": "overreact:voice/00",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/01": {
+    "sounds": [
+      {
+        "name": "overreact:voice/01",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/02": {
+    "sounds": [
+      {
+        "name": "overreact:voice/02",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/03": {
+    "sounds": [
+      {
+        "name": "overreact:voice/03",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/04": {
+    "sounds": [
+      {
+        "name": "overreact:voice/04",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/05": {
+    "sounds": [
+      {
+        "name": "overreact:voice/05",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/06": {
+    "sounds": [
+      {
+        "name": "overreact:voice/06",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/07": {
+    "sounds": [
+      {
+        "name": "overreact:voice/07",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/08": {
+    "sounds": [
+      {
+        "name": "overreact:voice/08",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/09": {
+    "sounds": [
+      {
+        "name": "overreact:voice/09",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/10": {
+    "sounds": [
+      {
+        "name": "overreact:voice/10",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/11": {
+    "sounds": [
+      {
+        "name": "overreact:voice/11",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/12": {
+    "sounds": [
+      {
+        "name": "overreact:voice/12",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/13": {
+    "sounds": [
+      {
+        "name": "overreact:voice/13",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/14": {
+    "sounds": [
+      {
+        "name": "overreact:voice/14",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/15": {
+    "sounds": [
+      {
+        "name": "overreact:voice/15",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/16": {
+    "sounds": [
+      {
+        "name": "overreact:voice/16",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/17": {
+    "sounds": [
+      {
+        "name": "overreact:voice/17",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/18": {
+    "sounds": [
+      {
+        "name": "overreact:voice/18",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/19": {
+    "sounds": [
+      {
+        "name": "overreact:voice/19",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/20": {
+    "sounds": [
+      {
+        "name": "overreact:voice/20",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/21": {
+    "sounds": [
+      {
+        "name": "overreact:voice/21",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/22": {
+    "sounds": [
+      {
+        "name": "overreact:voice/22",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/23": {
+    "sounds": [
+      {
+        "name": "overreact:voice/23",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/24": {
+    "sounds": [
+      {
+        "name": "overreact:voice/24",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/25": {
+    "sounds": [
+      {
+        "name": "overreact:voice/25",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/26": {
+    "sounds": [
+      {
+        "name": "overreact:voice/26",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/27": {
+    "sounds": [
+      {
+        "name": "overreact:voice/27",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/28": {
+    "sounds": [
+      {
+        "name": "overreact:voice/28",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/29": {
+    "sounds": [
+      {
+        "name": "overreact:voice/29",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/30": {
+    "sounds": [
+      {
+        "name": "overreact:voice/30",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/31": {
+    "sounds": [
+      {
+        "name": "overreact:voice/31",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/32": {
+    "sounds": [
+      {
+        "name": "overreact:voice/32",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/33": {
+    "sounds": [
+      {
+        "name": "overreact:voice/33",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/34": {
+    "sounds": [
+      {
+        "name": "overreact:voice/34",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/35": {
+    "sounds": [
+      {
+        "name": "overreact:voice/35",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/36": {
+    "sounds": [
+      {
+        "name": "overreact:voice/36",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/37": {
+    "sounds": [
+      {
+        "name": "overreact:voice/37",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/38": {
+    "sounds": [
+      {
+        "name": "overreact:voice/38",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/39": {
+    "sounds": [
+      {
+        "name": "overreact:voice/39",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/40": {
+    "sounds": [
+      {
+        "name": "overreact:voice/40",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/41": {
+    "sounds": [
+      {
+        "name": "overreact:voice/41",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/42": {
+    "sounds": [
+      {
+        "name": "overreact:voice/42",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/43": {
+    "sounds": [
+      {
+        "name": "overreact:voice/43",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/44": {
+    "sounds": [
+      {
+        "name": "overreact:voice/44",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/45": {
+    "sounds": [
+      {
+        "name": "overreact:voice/45",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/46": {
+    "sounds": [
+      {
+        "name": "overreact:voice/46",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/47": {
+    "sounds": [
+      {
+        "name": "overreact:voice/47",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/48": {
+    "sounds": [
+      {
+        "name": "overreact:voice/48",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/49": {
+    "sounds": [
+      {
+        "name": "overreact:voice/49",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/50": {
+    "sounds": [
+      {
+        "name": "overreact:voice/50",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/51": {
+    "sounds": [
+      {
+        "name": "overreact:voice/51",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/52": {
+    "sounds": [
+      {
+        "name": "overreact:voice/52",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/53": {
+    "sounds": [
+      {
+        "name": "overreact:voice/53",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/54": {
+    "sounds": [
+      {
+        "name": "overreact:voice/54",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/55": {
+    "sounds": [
+      {
+        "name": "overreact:voice/55",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/56": {
+    "sounds": [
+      {
+        "name": "overreact:voice/56",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/57": {
+    "sounds": [
+      {
+        "name": "overreact:voice/57",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/58": {
+    "sounds": [
+      {
+        "name": "overreact:voice/58",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/59": {
+    "sounds": [
+      {
+        "name": "overreact:voice/59",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/60": {
+    "sounds": [
+      {
+        "name": "overreact:voice/60",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/61": {
+    "sounds": [
+      {
+        "name": "overreact:voice/61",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/62": {
+    "sounds": [
+      {
+        "name": "overreact:voice/62",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "voice/63": {
+    "sounds": [
+      {
+        "name": "overreact:voice/63",
+        "attenuation_distance": 12
+      }
+    ]
+  }
+}

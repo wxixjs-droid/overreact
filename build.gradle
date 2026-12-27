@@ -1,0 +1,64 @@
+plugins {
+    id 'net.fabricmc.fabric-loom' version '1.20.2'
+}
+
+group = 'overreact'
+version = '1.2.0'
+
+repositories {
+    maven { url = 'https://maven.terraformersmc.com/releases/' }
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:26.4'
+    implementation 'net.fabricmc:fabric-loader:0.20.1'
+    implementation 'net.fabricmc.fabric-api:fabric-api:0.169.4+26.4'
+    compileOnly 'com.terraformersmc:modmenu:22.0.0-rc.3'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_25
+    targetCompatibility = JavaVersion.VERSION_25
+}
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') { expand(version: project.version) }
+}
+jar { from 'LICENSE' }
+
+tasks.register('coreChecks', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'overreact.CoreChecks'
+    enableAssertions = true
+}
+tasks.named("test") {
+    failOnNoDiscoveredTests = false
+    dependsOn coreChecks, "clientTransformChecks"
+}
+
+tasks.register('clientTransformChecks', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'overreact.ClientTransformChecks'
+    workingDir = file('.work')
+    doFirst { workingDir.mkdirs() }
+    systemProperty 'fabric.development', 'true'
+    systemProperty 'java.awt.headless', 'true'
+}
+
+loom {
+    runs {
+        gameTest {
+            server()
+            name 'Overreact server tests'
+            source sourceSets.test
+            runDir '.work/gametest'
+            vmArg '-Dfabric-api.gametest'
+            vmArg '-Dfabric-api.gametest.report-file=./results.xml'
+        }
+    }
+}

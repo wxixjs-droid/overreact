@@ -1,0 +1,8 @@
+.work/
+.gradle/
+build/
+run/
+logs/
+*.blend1
+__pycache__/
+Overreact-1.2.0-release.zip

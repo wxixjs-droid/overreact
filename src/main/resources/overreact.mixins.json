@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "overreact.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["PlayerEvents", "TameEvents", "SleepEvents", "Fishing", "Placement", "ExplosionEvents", "BlockChanges", "Trade", "Breakage", "LostItem"],
+  "client": ["SkinCapture", "AvatarPose", "VoiceResources"],
+  "injectors": {"defaultRequire": 1}
+}

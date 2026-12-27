@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "overreact",
+  "version": "${version}",
+  "name": "Overreact",
+  "description": "Head turns, broken tools and close calls trigger animated reactions above your character.",
+  "license": "All Rights Reserved",
+  "contributors": ["Voice: Amitaro's Voice Material Studio (https://amitaro.net/)"],
+  "icon": "assets/overreact/textures/gui/icon.png",
+  "environment": "*",
+  "mixins": ["overreact.mixins.json"],
+  "entrypoints": {
+    "main": ["overreact.Core"],
+    "client": ["overreact.Client"],
+    "modmenu": ["overreact.Menu"]
+  },
+  "depends": {
+    "minecraft": "26.4",
+    "java": ">=25",
+    "fabricloader": ">=0.20.1",
+    "fabric-api": ">=0.169.4"
+  },
+  "suggests": {"modmenu": "*"}
+}
